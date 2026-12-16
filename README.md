@@ -6,3 +6,11 @@ Designed a complete Plummer Block Assembly using CATIA V5, Including 3D modellin
 * Accurate Assembly Constraints
 * Exploded View & Engineering Drawings
 * Professional Mechanical Design Using CATIA V5
+# Software Used
+* CATIA V5
+# Project Structure
+* Individual Parts – 3D models of all components.
+* Assembly – Complete Plummer Block assembly.
+* Engineering Drawings – 2D technical drawings.
+* Exploded View – Assembly component representation.
+* Bill of Materials – Component list and quantities.
